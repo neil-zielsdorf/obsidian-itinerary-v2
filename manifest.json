@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-itinerary-v2",
+	"name": "Itinerary v2",
+	"version": "2.0.0",
+	"minAppVersion": "0.11.10",
+	"description": "Make planning your trip or event easier by rendering a calendar from event information found in your notes. (v2 fork: FullCalendar v6, fixes multi-day all-day event rendering.)",
+	"author": "Adam Coddington (original); Neil Zielsdorf (v2 fork)",
+	"authorUrl": "https://coddingtonbear.net/",
+	"isDesktopOnly": false
+}
